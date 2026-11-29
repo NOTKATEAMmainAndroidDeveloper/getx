@@ -1,0 +1,26 @@
+# Dart and Flutter
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+
+# Library dependency lockfiles
+/pubspec.lock
+/example/pubspec.lock
+
+# FVM SDK cache
+.fvm/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
