@@ -1,6 +1,6 @@
 name: get
 description: Open screens/snackbars/dialogs without context, manage states and inject dependencies easily with GetX.
-version: 4.7.3+1
+version: 4.7.3+2
 homepage: https://github.com/jonataslaw/getx
 
 environment:
@@ -12,8 +12,8 @@ dependencies:
     sdk: flutter
   web: ">=0.5.0 <2.0.0"
 
-  material_ui: 1.0.0
-  cupertino_ui: 1.0.0
+  material_ui: ^1.0.0
+  cupertino_ui: ^1.0.0
 dev_dependencies:
   flutter_lints: ^6.0.0
   flutter_test:
